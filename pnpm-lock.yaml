@@ -13,7 +13,7 @@ importers:
         version: 12.1.0(@types/node@26.6.6)
       '@inquirer/figures':
         specifier: ^2.0.8
-        version: 2.1.0
+        version: 2.1.1
     devDependencies:
       '@arethetypeswrong/cli':
         specifier: ^0.18.5
@@ -328,9 +328,9 @@ packages:
       '@types/node':
         optional: true
 
-  '@inquirer/figures@2.1.0':
-    resolution: {integrity: sha512-CR9u2PME23jxy2SOyTb117efwAAPm98Zr+LoWI+PiQ55D6U8Yeu/HyFTxwytKhPa6oxAGzdsm2Kg7oLS6B9z8w==}
-    engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
+  '@inquirer/figures@2.1.1':
+    resolution: {integrity: sha512-63AOoKi9Wlsd1G+X5dKRg15GzN/WIEf0VghxHkcVn9JswideMlwq40qJMAO3II6JyhpDZPmi3CmVKjwOSYBAmA==}
+    engines: {node: '>=23.5.0 || ^22.13.0 || ^20.17.0'}
 
   '@inquirer/testing@3.4.0':
     resolution: {integrity: sha512-Lch238Zd6Yw73pUM1qWWsR9+dHZube7QMs3JsZvmdUC8TaFVd9lT3SGfCxdslgHTyA7pzJEFDTiIrLE4IvdNOQ==}
@@ -1903,7 +1903,7 @@ snapshots:
   '@inquirer/core@12.1.0(@types/node@26.6.6)':
     dependencies:
       '@inquirer/ansi': 2.1.0
-      '@inquirer/figures': 2.1.0
+      '@inquirer/figures': 2.1.1
       '@inquirer/type': 4.3.0(@types/node@26.6.6)
       cli-width: 4.1.0
       fast-wrap-ansi: 0.2.2
@@ -1912,7 +1912,7 @@ snapshots:
     optionalDependencies:
       '@types/node': 26.6.6
 
-  '@inquirer/figures@2.1.0': {}
+  '@inquirer/figures@2.1.1': {}
 
   '@inquirer/testing@3.4.0(@types/node@26.6.6)(vitest@4.1.11(@types/node@26.6.6)(vite@8.3.8(@types/node@26.6.6)(esbuild@0.28.2)(tsx@4.23.15)))':
     dependencies:
